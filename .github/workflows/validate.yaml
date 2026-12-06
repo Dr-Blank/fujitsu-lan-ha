@@ -14,4 +14,4 @@ permissions:
 
 jobs:
   validate:
-    uses: Dr-Blank/ha-integration-ci/.github/workflows/validate.yaml@15390ee063de87b9bbf0d5cd607adf325866757e # v1.0.0
+    uses: Dr-Blank/ha-integration-ci/.github/workflows/validate.yaml@8bb8dd71791ffd3f07acbb90fea6ecbd63a03683 # v1.3.0
