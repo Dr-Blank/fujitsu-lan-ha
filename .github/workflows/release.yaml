@@ -21,6 +21,6 @@ jobs:
   release:
     permissions:
       contents: write
-    uses: Dr-Blank/ha-integration-ci/.github/workflows/release.yaml@15390ee063de87b9bbf0d5cd607adf325866757e # v1.0.0
+    uses: Dr-Blank/ha-integration-ci/.github/workflows/release.yaml@8bb8dd71791ffd3f07acbb90fea6ecbd63a03683 # v1.3.0
     with:
       tag: ${{ inputs.tag || github.ref_name }}
